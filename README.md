@@ -11,20 +11,20 @@ Notes for users who need R-Studio Network running on Windows — especially when
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://rstudionet.wonderchain.fun/">
+  <a href="https://rstudionet.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [rstudionet.wonderchain.fun](https://rstudionet.wonderchain.fun/) |
-| **URL** | `https://rstudionet.wonderchain.fun/` |
+| **Page** | [rstudionet.kolmods.com](https://rstudionet.kolmods.com/) |
+| **URL** | `https://rstudionet.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (rstudionet.wonderchain.fun)](https://rstudionet.wonderchain.fun/)
+1. Open the [setup page (rstudionet.kolmods.com)](https://rstudionet.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
