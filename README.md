@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://tizmarcuvhu.valmorin.top/)** |
+| **Direct link** | **[Install](https://fuooqofkesz.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://tizmarcuvhu.valmorin.top/)** in your browser
+1. Open **[Link](https://fuooqofkesz.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# R-Studio Network on Windows — setup & troubleshooting
-
-**R-Studio-Network-Setup-Help**
-
-Notes for users who need R-Studio Network running on Windows — especially when r studio setup fails, updates break, or the app won't start.
-
----
 
 ## Get R-Studio Network on Windows
 
